@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/hectorwarrior951"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://instagram.com/hectorwarrior951"><img src="assets/instagram.svg" height="72" alt="Instagram: @hectorwarrior951"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/email.svg" height="72" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
@@ -90,11 +90,7 @@ Un reproductor para la música que ya tienes descargada, con app de **Windows** 
 Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry Dash. Cada visita da **Ekto Coins**, una moneda propia con la que se sube de nivel, se desbloquean insignias y se canjean productos de la tienda.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🛒_productos-120-7c3aed?style=for-the-badge" alt="120 productos">
-  <img src="https://img.shields.io/badge/🎵_canciones-717-4f46e5?style=for-the-badge" alt="717 canciones">
-  <img src="https://img.shields.io/badge/🎮_minijuegos-22-06b6d4?style=for-the-badge" alt="22 minijuegos">
-  <img src="https://img.shields.io/badge/🎟️_niveles_de_pase-100-db2777?style=for-the-badge" alt="100 niveles de pase">
-  <img src="https://img.shields.io/badge/🧠_preguntas-500-f59e0b?style=for-the-badge" alt="500 preguntas">
+  <img src="assets/ekto-cifras.svg" width="810" alt="120 productos. 717 canciones. 22 minijuegos. 100 niveles de pase. 500 preguntas del test.">
 </p>
 
 <table>
@@ -173,8 +169,8 @@ I'm open to **internships and new opportunities**. Feel free to reach out on Ins
 
 <p align="center">
   ¿Hablamos de algún proyecto o de prácticas?<br><br>
-  <a href="https://instagram.com/hectorwarrior951"><img src="https://img.shields.io/badge/@hectorwarrior951-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @hectorwarrior951"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="https://img.shields.io/badge/hecguesan@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="hecguesan@gmail.com"></a>
+  <a href="https://instagram.com/hectorwarrior951"><img src="assets/instagram.svg" height="72" alt="Instagram: @hectorwarrior951"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/email.svg" height="72" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
 <p align="center">
