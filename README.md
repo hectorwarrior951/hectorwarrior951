@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/hectorwarrior951"><img src="assets/instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="assets/email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
+  <a href="https://instagram.com/hectorwarrior951"><img src="assets/boton-instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
@@ -169,8 +169,8 @@ I'm open to **internships and new opportunities**. Feel free to reach out on Ins
 
 <p align="center">
   ¿Hablamos de algún proyecto o de prácticas?<br><br>
-  <a href="https://instagram.com/hectorwarrior951"><img src="assets/instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="assets/email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
+  <a href="https://instagram.com/hectorwarrior951"><img src="assets/boton-instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
 <p align="center">
