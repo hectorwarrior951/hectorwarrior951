@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:06b6d4&height=220&section=header&text=H%C3%A9ctor%20Warrior&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20en%20formaci%C3%B3n%20desde%20Valencia&descSize=20&descAlignY=56&animation=fadeIn" alt="Héctor Warrior, desarrollador en formación desde Valencia" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:06b6d4&height=220&section=header&text=H%C3%A9ctor%20Warrior&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descSize=20&descAlignY=56&animation=fadeIn" alt="Héctor Warrior, estudiante de Desarrollo de Aplicaciones Web" width="100%">
 </p>
 
 <p align="center">
   <a href="#-proyectos-destacados">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Creo+apps+para+Windows+y+Android;Si+lo+uso+cada+d%C3%ADa%2C+lo+programo+yo;Building+apps+I+use+every+day" alt="Estudiante de 1º de DAW en Valencia. Creo apps para Windows y Android.">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Me+apasiona+el+desarrollo+de+software;Aprendiendo+Java%2C+SQL+y+desarrollo+web;Passionate+about+software+development" alt="Estudiante de 1º de DAW en Valencia. Me apasiona el desarrollo de software.">
   </a>
 </p>
 
@@ -22,18 +22,17 @@
 </p>
 
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
-## 🦁 Sobre mí
+## 👨‍💻 Sobre mí
 
-Estudio **Desarrollo de Aplicaciones Web** y fuera de clase construyo las aplicaciones que yo mismo uso cada día. Me gusta cuidar cada detalle: que se vea bien en el ordenador y en el móvil, que vaya rápido y que se pueda usar con el teclado.
+Soy estudiante de **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata, en Valencia. Me apasiona el desarrollo de software y dedico mi tiempo libre a seguir formándome con proyectos personales, cuidando el diseño, el rendimiento y la accesibilidad.
 
 ```js
 const hector = {
   ubicacion:   "Valencia, España",
   estudios:    "1º de DAW en el CIPFP Mislata",
-  construyendo: ["KeepSong", "EktoPlackXD951"],
+  proyectos:   ["KeepSong", "EktoPlackXD951"],
   aprendiendo: ["Java", "SQL", "Git y GitHub en equipo"],
-  filosofia:   "Si lo uso cada día, lo programo yo",
-  buscando:    "Prácticas y proyectos con los que seguir aprendiendo",
+  buscando:    "Prácticas y oportunidades para seguir creciendo",
 };
 ```
 
@@ -165,12 +164,12 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
 ## 🇬🇧 In English
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. Outside class I build the apps I use every day:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I keep learning through personal projects such as:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
 
-I'm open to **internships and projects**. Feel free to reach out on Instagram or by email.
+I'm open to **internships and new opportunities**. Feel free to reach out on Instagram or by email.
 
 <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
 ## 📬 Contacto
