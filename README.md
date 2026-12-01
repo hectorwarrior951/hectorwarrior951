@@ -10,10 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Valencia-España-0b7285?style=flat-square" alt="Valencia, España">
-  <img src="https://img.shields.io/badge/🎓_1º_DAW-CIPFP_Mislata-4f46e5?style=flat-square" alt="1º DAW en el CIPFP Mislata">
-  <img src="https://img.shields.io/badge/🤝_Abierto_a-prácticas_y_proyectos-2b8a3e?style=flat-square" alt="Abierto a prácticas y proyectos">
-  <img src="https://komarev.com/ghpvc/?username=hectorwarrior951&label=Visitas&color=7c3aed&style=flat-square" alt="Visitas al perfil">
+  <img src="assets/datos.svg" width="772" alt="Valencia, España. 1º DAW en el CIPFP Mislata. Abierto a prácticas.">
 </p>
 
 <p align="center">
@@ -178,6 +175,10 @@ I'm open to **internships and new opportunities**. Feel free to reach out on Ins
   ¿Hablamos de algún proyecto o de prácticas?<br><br>
   <a href="https://instagram.com/hectorwarrior951"><img src="https://img.shields.io/badge/@hectorwarrior951-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @hectorwarrior951"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="https://img.shields.io/badge/hecguesan@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="hecguesan@gmail.com"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hectorwarrior951&label=Visitas%20al%20perfil&color=7c3aed&style=flat-square" alt="Visitas al perfil">
 </p>
 
 <p align="center">
