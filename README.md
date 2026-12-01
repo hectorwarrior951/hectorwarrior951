@@ -23,15 +23,42 @@
 
 Soy estudiante de **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata, en Valencia. Me apasiona el desarrollo de software y dedico mi tiempo libre a seguir formándome con proyectos personales, cuidando el diseño, el rendimiento y la accesibilidad.
 
+Manejo con soltura **Claude y Claude Code**, y los uso a diario como herramienta de trabajo: me ayudan a investigar, planificar y llevar a cabo las ideas y proyectos que se me ocurren, siempre entendiendo y revisando lo que construyo.
+
 ```js
 const hector = {
   ubicacion:   "Valencia, España",
   estudios:    "1º de DAW en el CIPFP Mislata",
   proyectos:   ["KeepSong", "EktoPlackXD951"],
   aprendiendo: ["Java", "SQL", "Git y GitHub en equipo"],
+  ia:          ["Claude", "Claude Code"],
   buscando:    "Prácticas y oportunidades para seguir creciendo",
 };
 ```
+
+<!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
+## 💼 Experiencia
+
+### 🎬 Creador de contenido en TikTok
+**@ektoplackxd951** &nbsp;|&nbsp; Febrero de 2021 – actualidad
+
+Cuenta de gameplays de **Brawl Stars, Clash Royale y Geometry Dash** con humor. Empecé subiendo uno o dos vídeos al día y en nueve meses superé los **70.000 seguidores**.
+
+<p align="center">
+  <img src="assets/tiktok-cifras.svg" width="810" alt="68,6K seguidores. Pico de 72,2K en diciembre de 2021. 3,1M visitas y 458,6K likes en un vídeo. 1,5M visitas en el segundo.">
+</p>
+
+<p align="center">
+  <img src="assets/tiktok-trayectoria.svg" width="810" alt="Febrero 2021: empiezo en TikTok. Abril 2021: vídeo de 1,5M. Noviembre 2021: 70K seguidores. Diciembre 2021: pico de 72,2K. Enero 2024: vídeo de 3,1M. Hoy: 68,6K seguidores.">
+</p>
+
+- 🎥 **Creación y edición** de vídeos cortos, con constancia diaria durante meses.
+- 📈 **Crecimiento orgánico:** dos vídeos por encima del millón de visitas y nueve listas temáticas.
+- 🗣️ **Comunicación** con una comunidad grande, que después llevé a mi web con su propia red social.
+
+<p align="center">
+  <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/boton-tiktok.svg" height="74" alt="Abrir TikTok: @ektoplackxd951"></a>
+</p>
 
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
 ## 🚀 Proyectos destacados
@@ -157,7 +184,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
 ## 🇬🇧 In English
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I keep learning through personal projects such as:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been a **TikTok content creator** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), reaching a peak of 72.2K followers and a video with 3.1M views. Some of my personal projects:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.

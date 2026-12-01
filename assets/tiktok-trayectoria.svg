@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="132" viewBox="0 0 810 132" role="img" aria-label="FEB 2021: Empiezo en TikTok, 1-2 vídeos al día. ABR 2021: Vídeo de 1,5M, 60K likes. NOV 2021: 70K seguidores, en 9 meses. DIC 2021: Pico de 72,2K, seguidores. ENE 2024: Vídeo de 3,1M, 458,6K likes. HOY: 68,6K seguidores, y web oficial">
+  <defs><linearGradient id="borde" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="0.5" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1530"/><stop offset="1" stop-color="#0f0d1d"/>
+    </linearGradient>
+    <style>
+      .cifra { font: 800 30px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+      .pie { font: 600 12.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #c4b5fd; }
+      .fecha { font: 700 10.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #9d8cd6; }
+      .hito { font: 700 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f5f3ff; }
+      .detalle { font: 500 12px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a5a1c2; }
+      .tarjeta { fill: url(#fondo); stroke: url(#borde); stroke-width: 1.5; }
+    </style>
+    <linearGradient id="linea" gradientUnits="userSpaceOnUse" x1="72.5" y1="0" x2="737.5" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="0.6" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+    <rect class="tarjeta" x="6" y="6" width="798" height="120" rx="18"/>
+  <line x1="72.5" y1="52" x2="737.5" y2="52" stroke="url(#linea)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="72.5" cy="52" r="8" fill="#0f0d1d" stroke="#a78bfa" stroke-width="3"/>
+  <text class="fecha" x="72.5" y="32" text-anchor="middle">FEB 2021</text>
+  <text class="hito" x="72.5" y="88" text-anchor="middle">Empiezo en TikTok</text>
+  <text class="detalle" x="72.5" y="108" text-anchor="middle">1-2 vídeos al día</text>
+  <circle cx="205.5" cy="52" r="8" fill="#0f0d1d" stroke="#a78bfa" stroke-width="3"/>
+  <text class="fecha" x="205.5" y="32" text-anchor="middle">ABR 2021</text>
+  <text class="hito" x="205.5" y="88" text-anchor="middle">Vídeo de 1,5M</text>
+  <text class="detalle" x="205.5" y="108" text-anchor="middle">60K likes</text>
+  <circle cx="338.5" cy="52" r="8" fill="#0f0d1d" stroke="#a78bfa" stroke-width="3"/>
+  <text class="fecha" x="338.5" y="32" text-anchor="middle">NOV 2021</text>
+  <text class="hito" x="338.5" y="88" text-anchor="middle">70K seguidores</text>
+  <text class="detalle" x="338.5" y="108" text-anchor="middle">en 9 meses</text>
+  <circle cx="471.5" cy="52" r="8" fill="#0f0d1d" stroke="#a78bfa" stroke-width="3"/>
+  <text class="fecha" x="471.5" y="32" text-anchor="middle">DIC 2021</text>
+  <text class="hito" x="471.5" y="88" text-anchor="middle">Pico de 72,2K</text>
+  <text class="detalle" x="471.5" y="108" text-anchor="middle">seguidores</text>
+  <circle cx="604.5" cy="52" r="8" fill="#0f0d1d" stroke="#a78bfa" stroke-width="3"/>
+  <text class="fecha" x="604.5" y="32" text-anchor="middle">ENE 2024</text>
+  <text class="hito" x="604.5" y="88" text-anchor="middle">Vídeo de 3,1M</text>
+  <text class="detalle" x="604.5" y="108" text-anchor="middle">458,6K likes</text>
+  <circle cx="737.5" cy="52" r="7" fill="#34d399" fill-opacity="0.5">
+      <animate attributeName="r" values="7;15;7" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.5;0;0.5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="737.5" cy="52" r="8" fill="#0f0d1d" stroke="#34d399" stroke-width="3"/>
+  <text class="fecha" x="737.5" y="32" text-anchor="middle">HOY</text>
+  <text class="hito" x="737.5" y="88" text-anchor="middle">68,6K seguidores</text>
+  <text class="detalle" x="737.5" y="108" text-anchor="middle">y web oficial</text>
+</svg>
