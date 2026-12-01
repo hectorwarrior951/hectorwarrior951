@@ -1,27 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="264" height="72" viewBox="0 0 264 72" role="img" aria-label="Email: hecguesan@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="74" viewBox="0 0 336 74" role="img" aria-label="Enviar un email a hecguesan@gmail.com">
   <defs>
-    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7c3aed"/><stop offset="0.5" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+    <linearGradient id="relleno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+    <linearGradient id="brillo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1a1530"/><stop offset="1" stop-color="#0f0d1d"/>
-    </linearGradient>
-    <style>
-      .etiqueta { font: 700 10.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.6px; fill: #9d8cd6; }
-      .valor { font: 600 16px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f5f3ff; }
-      .cifra { font: 800 30px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
-      .pie { font: 600 12.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #c4b5fd; }
-      .tarjeta { fill: url(#fondo); stroke: url(#borde); stroke-width: 1.5; }
-    </style>
+    <filter id="sombra" x="-20%" y="-30%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#dc2626" flood-opacity="0.45"/>
+    </filter>
   </defs>
-  <g transform="translate(6 6)">
-    <rect class="tarjeta" width="252" height="60" rx="16"/>
-    <circle cx="32" cy="30" r="19" fill="#f97316" fill-opacity="0.18"/>
-    <g transform="translate(20 21)" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="round">
+  <g transform="translate(8 5)">
+    <rect width="320" height="56" rx="28.0" fill="url(#relleno)" filter="url(#sombra)"/>
+    <rect width="320" height="56" rx="28.0" fill="url(#brillo)"/>
+    <g transform="translate(21 19)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
       <rect x="1" y="1" width="22" height="16" rx="3"/>
       <path d="M2 3l10 7.5L22 3"/>
     </g>
-    <text class="etiqueta" x="62" y="25">EMAIL</text>
-    <text class="valor" x="62" y="45">hecguesan@gmail.com</text>
+    <text x="56" y="34.0" fill="#fff" style="font: 700 17px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;">hecguesan@gmail.com</text>
+    <circle cx="290" cy="28.0" r="15" fill="#fff" fill-opacity="0.22"/>
+    <path transform="translate(284 22.0)" d="M2 10L10 2M4 2h6v6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
