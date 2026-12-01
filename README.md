@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="#-proyectos-destacados">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Creo+apps+para+Windows+y+Android;HTML%2C+CSS+y+JavaScript+escritos+a+mano;Si+lo+uso+cada+d%C3%ADa%2C+lo+programo+yo;Building+apps+I+use+every+day" alt="Estudiante de 1º de DAW en Valencia. Creo apps para Windows y Android.">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Creo+apps+para+Windows+y+Android;Si+lo+uso+cada+d%C3%ADa%2C+lo+programo+yo;Building+apps+I+use+every+day" alt="Estudiante de 1º de DAW en Valencia. Creo apps para Windows y Android.">
   </a>
 </p>
 
@@ -83,7 +83,7 @@ Un reproductor para la música que ya tienes descargada, con app de **Windows** 
   <img src="https://img.shields.io/badge/Actualizaciones-firmadas_ed25519-555?style=flat-square" alt="Actualizaciones firmadas con ed25519">
 </p>
 
-<sub>🔒 Código privado. Interfaz hecha a mano sin frameworks; en Windows corre sobre Electron con un servidor local y en Android es una app nativa en Java con WebView. Cuentas y sincronización con Supabase.</sub>
+<sub>🔒 Código privado. En Windows corre sobre Electron con un servidor local y en Android es una app nativa en Java con WebView. Cuentas y sincronización con Supabase.</sub>
 
 ---
 
@@ -121,7 +121,6 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 | 💬 **Red social #EktoArmy** | Publicaciones, canales, mensajes directos, GIFs y perfiles sin salir de la web. |
 | 🎨 **Perfil personalizable** | 25 insignias, marcos, banners animados, temas, cursores y mascotas. |
 | 🧱 **Una sola página** | Todo en `index.html` con un router propio y transiciones animadas entre secciones. |
-| 🪶 **Sin frameworks** | Unos 1,7 MB de HTML, CSS y JavaScript escritos a mano, sin librerías ni compilación. |
 | ♿ **Accesible** | Se usa entera con el teclado y tiene modo de movimiento reducido. |
 
 <p>
@@ -169,7 +168,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. Outside class I build the apps I use every day:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
-- 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network. Hand-written HTML, CSS and JavaScript, no frameworks.
+- 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
 
 I'm open to **internships and projects**. Feel free to reach out on Instagram or by email.
 
