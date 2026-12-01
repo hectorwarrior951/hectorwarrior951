@@ -39,24 +39,20 @@ const hector = {
 <!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
 ## 💼 Experiencia
 
-### 🎬 Creador de contenido en TikTok
-**@ektoplackxd951** &nbsp;|&nbsp; Febrero de 2021 – actualidad
+### 📱 Creación y gestión de redes sociales
+**Creador de contenido en TikTok** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)) &nbsp;|&nbsp; Desde 2021
 
-Cuenta de gameplays de **Brawl Stars, Clash Royale y Geometry Dash** con humor. Empecé subiendo uno o dos vídeos al día y en nueve meses superé los **70.000 seguidores**.
+Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojuegos y humor. Llegué a reunir una comunidad de más de 70.000 seguidores y varios de mis vídeos se hicieron virales.
 
-<p align="center">
-  <img src="assets/tiktok-cifras.svg" width="810" alt="68,6K seguidores. Pico de 72,2K en diciembre de 2021. 3,1M visitas y 458,6K likes en un vídeo. 1,5M visitas en el segundo.">
-</p>
-
-<p align="center">
-  <img src="assets/tiktok-trayectoria.svg" width="810" alt="Febrero 2021: empiezo en TikTok. Abril 2021: vídeo de 1,5M. Noviembre 2021: 70K seguidores. Diciembre 2021: pico de 72,2K. Enero 2024: vídeo de 3,1M. Hoy: 68,6K seguidores.">
-</p>
-
-- 🎥 **Creación y edición** de vídeos cortos, con constancia diaria durante meses.
-- 📈 **Crecimiento orgánico:** dos vídeos por encima del millón de visitas y nueve listas temáticas.
-- 🗣️ **Comunicación** con una comunidad grande, que después llevé a mi web con su propia red social.
+- 🗓️ **Planificación y constancia:** publicación de uno o dos vídeos al día durante meses.
+- 🎬 **Creación de contenido:** idea, grabación y edición de vídeo corto adaptado a cada plataforma.
+- 📈 **Análisis y crecimiento:** detectar qué formatos y temas funcionan mejor para hacer crecer la cuenta de forma orgánica.
+- 💬 **Gestión de comunidad:** trato con los seguidores y una red social propia dentro de mi web.
+- 🔁 **Varias plataformas:** TikTok, YouTube e Instagram.
 
 <p align="center">
+  <img src="assets/redes-datos.svg" width="548" alt="Pico en TikTok: 72K seguidores. Vídeos virales: 3,1M y 1,5M de visitas.">
+  <br>
   <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/boton-tiktok.svg" height="74" alt="Abrir TikTok: @ektoplackxd951"></a>
 </p>
 
@@ -184,7 +180,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
 ## 🇬🇧 In English
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been a **TikTok content creator** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), reaching a peak of 72.2K followers and a video with 3.1M views. Some of my personal projects:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. Some of my personal projects:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
