@@ -21,7 +21,7 @@
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata, en Valencia. Me apasiona el desarrollo de software y dedico mi tiempo libre a seguir formándome con proyectos personales, cuidando el diseño, el rendimiento y la accesibilidad.
+Soy estudiante de **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata, en Valencia. Me apasiona el desarrollo de software y dedico mi tiempo libre a seguir formándome con proyectos personales, cuidando el diseño, el rendimiento y la accesibilidad. Soy una persona **muy creativa** y me gusta llevar esa creatividad tanto al código como a la creación de contenido audiovisual.
 
 Manejo con soltura **Claude y Claude Code**, y los uso a diario como herramienta de trabajo: me ayudan a investigar, planificar y llevar a cabo las ideas y proyectos que se me ocurren, siempre entendiendo y revisando lo que construyo.
 
@@ -45,7 +45,9 @@ const hector = {
 Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojuegos y humor. Llegué a reunir una comunidad de más de 70.000 seguidores y varios de mis vídeos se hicieron virales.
 
 - 🗓️ **Planificación y constancia:** publicación de uno o dos vídeos al día durante meses.
-- 🎬 **Creación de contenido:** idea, grabación y edición de vídeo corto adaptado a cada plataforma.
+- 💡 **Creatividad:** ideas y formatos propios (retos, parodias de anuncios, edits) para diferenciar el contenido.
+- ✂️ **Edición de vídeo con CapCut:** buen manejo de cortes, ritmo, transiciones, efectos, textos y sonido en vídeo corto.
+- 🎬 **Creación de contenido:** idea, grabación y montaje adaptados a cada plataforma.
 - 📈 **Análisis y crecimiento:** detectar qué formatos y temas funcionan mejor para hacer crecer la cuenta de forma orgánica.
 - 💬 **Gestión de comunidad:** trato con los seguidores y una red social propia dentro de mi web.
 - 🔁 **Varias plataformas:** TikTok, YouTube e Instagram.
@@ -160,6 +162,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/GitHub_Desktop-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Desktop">
+  <img src="https://img.shields.io/badge/✂️_CapCut-000000?style=for-the-badge" alt="CapCut">
 </p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
@@ -180,7 +183,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
 ## 🇬🇧 In English
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. Some of my personal projects:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. I'm very creative and skilled at video editing, mainly with **CapCut**. Some of my personal projects:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
