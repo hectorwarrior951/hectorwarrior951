@@ -58,6 +58,11 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
   <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/boton-tiktok.svg" height="74" alt="Abrir TikTok: @ektoplackxd951"></a>
 </p>
 
+### 🤝 Otros proyectos de redes y contenido
+
+- 🏀 **Gestión de redes de un club deportivo local:** diseño y publicación en Instagram de resultados, agenda de partidos y noticias, con plantillas propias para mantener una imagen coherente.
+- 🎞️ **Producción de vídeos para un canal de YouTube:** guion, animación, edición y publicación de Shorts, revisando las métricas de cada vídeo para mejorar los siguientes.
+
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
 ## 🚀 Proyectos destacados
 
@@ -183,7 +188,7 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
 ## 🇬🇧 In English
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. I'm very creative and skilled at video editing, mainly with **CapCut**. Some of my personal projects:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. I'm very creative and skilled at video editing, mainly with **CapCut**. I also manage the social media of a local sports club and produce animated Shorts for a YouTube channel. Some of my personal projects:
 
 - 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
