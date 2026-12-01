@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="308" height="74" viewBox="0 0 308 74" role="img" aria-label="Abrir Instagram: @hectorwarrior951">
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="74" viewBox="0 0 332 74" role="img" aria-label="Abrir Instagram: @hector_warrior.951">
   <defs>
     <linearGradient id="relleno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a826"/><stop offset="0.45" stop-color="#e1306c"/><stop offset="1" stop-color="#833ab4"/></linearGradient>
     <linearGradient id="brillo" x1="0" y1="0" x2="0" y2="1">
@@ -9,15 +9,15 @@
     </filter>
   </defs>
   <g transform="translate(8 5)">
-    <rect width="292" height="56" rx="28.0" fill="url(#relleno)" filter="url(#sombra)"/>
-    <rect width="292" height="56" rx="28.0" fill="url(#brillo)"/>
+    <rect width="316" height="56" rx="28.0" fill="url(#relleno)" filter="url(#sombra)"/>
+    <rect width="316" height="56" rx="28.0" fill="url(#brillo)"/>
     <g transform="translate(22 17)" fill="none" stroke="#fff" stroke-width="2.2">
       <rect x="1" y="1" width="20" height="20" rx="6"/>
       <circle cx="11" cy="11" r="4.6"/>
       <circle cx="16.6" cy="5.4" r="1.2" fill="#fff" stroke="none"/>
     </g>
-    <text x="56" y="34.0" fill="#fff" style="font: 700 17px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;">@hectorwarrior951</text>
-    <circle cx="262" cy="28.0" r="15" fill="#fff" fill-opacity="0.22"/>
-    <path transform="translate(256 22.0)" d="M2 10L10 2M4 2h6v6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="34.0" fill="#fff" style="font: 700 17px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;">@hector_warrior.951</text>
+    <circle cx="286" cy="28.0" r="15" fill="#fff" fill-opacity="0.22"/>
+    <path transform="translate(280 22.0)" d="M2 10L10 2M4 2h6v6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:06b6d4&height=220&section=header&text=H%C3%A9ctor%20Warrior&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descSize=20&descAlignY=56&animation=fadeIn" alt="Héctor Warrior, estudiante de Desarrollo de Aplicaciones Web" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:06b6d4&height=220&section=header&text=H%C3%A9ctor%20Guerrero&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descSize=20&descAlignY=56&animation=fadeIn" alt="Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web" width="100%">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/hectorwarrior951"><img src="assets/boton-instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
+  <a href="https://instagram.com/hector_warrior.951"><img src="assets/boton-ig.svg" height="74" alt="Instagram: @hector_warrior.951"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
@@ -169,7 +169,7 @@ I'm open to **internships and new opportunities**. Feel free to reach out on Ins
 
 <p align="center">
   ¿Hablamos de algún proyecto o de prácticas?<br><br>
-  <a href="https://instagram.com/hectorwarrior951"><img src="assets/boton-instagram.svg" height="74" alt="Instagram: @hectorwarrior951"></a>
+  <a href="https://instagram.com/hector_warrior.951"><img src="assets/boton-ig.svg" height="74" alt="Instagram: @hector_warrior.951"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
 </p>
 
