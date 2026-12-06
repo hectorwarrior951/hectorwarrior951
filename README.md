@@ -63,6 +63,17 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 - 🏀 **Gestión de redes de un club deportivo local:** diseño y publicación en Instagram de resultados, agenda de partidos y noticias, con plantillas propias para mantener una imagen coherente.
 - 🎞️ **Producción de vídeos para un canal de YouTube:** guion, animación, edición y publicación de Shorts, revisando las métricas de cada vídeo para mejorar los siguientes.
 
+<!-- ═══════════════════════════ HERRAMIENTAS ═══════════════════════════ -->
+## 🛠️ Herramientas
+
+<p align="center">
+  <img src="assets/herramientas-domino.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
+</p>
+
+<p align="center">
+  <img src="assets/herramientas-grado.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, SQL, Java, Docker, IntelliJ, VS Code y Git">
+</p>
+
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
 ## 🚀 Proyectos destacados
 
@@ -154,21 +165,6 @@ Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry D
 </p>
 
 <sub>🔒 Código privado.</sub>
-
-<!-- ═══════════════════════════ TECNOLOGÍAS ═══════════════════════════ -->
-## 🛠️ Tecnologías y herramientas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,java,androidstudio,supabase,python,mysql&perline=10" alt="HTML, CSS, JavaScript, Node.js, Electron, Java, Android Studio, Supabase, Python, MySQL">
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,powershell,windows,android&perline=10" alt="Git, GitHub, VS Code, IntelliJ IDEA, Docker, PowerShell, Windows, Android">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/GitHub_Desktop-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Desktop">
-  <img src="https://img.shields.io/badge/✂️_CapCut-000000?style=for-the-badge" alt="CapCut">
-</p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
 ## 📈 Actividad
