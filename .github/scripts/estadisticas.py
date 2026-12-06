@@ -89,9 +89,9 @@ bw = cw / 12
 for i, (m, v) in enumerate(por_mes):
     h = max(3, v / tope * ch) if v else 3
     x = cx0 + i * bw + 8
-    p.append(f'<rect x="{x:.1f}" y="{base-h:.1f}" width="{bw-16:.1f}" height="{h:.1f}" rx="6" fill="url(#barra)" opacity="{1 if v else .25}"/>')
+    p.append(f'<rect x="{x:.1f}" y="{base-h:.1f}" width="{bw-16:.1f}" height="{h:.1f}" rx="6" fill="url(#barra)" opacity="{1 if v else .25}" class="crece" style="animation-delay:{i*0.07:.2f}s"/>')
     if v:
-        p.append(f'<text class="valor" x="{x+(bw-16)/2:.1f}" y="{base-h-8:.1f}" text-anchor="middle">{v}</text>')
+        p.append(f'<text class="valor aparece" x="{x+(bw-16)/2:.1f}" y="{base-h-8:.1f}" text-anchor="middle" style="animation-delay:{0.6 + i*0.07:.2f}s">{v}</text>')
     p.append(f'<text class="eje" x="{x+(bw-16)/2:.1f}" y="{base+20}" text-anchor="middle">{m}</text>')
 p.append(f'<line x1="{cx0}" y1="{base+.5}" x2="{cx0+cw}" y2="{base+.5}" stroke="#2e2850"/>')
 
@@ -104,7 +104,7 @@ for i in range(7):
     v = por_dia[i]
     h = max(3, v / tope_d * ch) if v else 3
     x = dx0 + i * dw + 6
-    p.append(f'<rect x="{x:.1f}" y="{base-h:.1f}" width="{dw-12:.1f}" height="{h:.1f}" rx="6" fill="url(#barra2)" opacity="{1 if v else .25}"/>')
+    p.append(f'<rect x="{x:.1f}" y="{base-h:.1f}" width="{dw-12:.1f}" height="{h:.1f}" rx="6" fill="url(#barra2)" opacity="{1 if v else .25}" class="crece" style="animation-delay:{0.4 + i*0.07:.2f}s"/>')
     p.append(f'<text class="eje" x="{x+(dw-12)/2:.1f}" y="{base+20}" text-anchor="middle">{DIAS[i]}</text>')
 p.append(f'<line x1="{dx0}" y1="{base+.5}" x2="{W-40}" y2="{base+.5}" stroke="#2e2850"/>')
 
@@ -114,11 +114,11 @@ p.append(f'<text class="seccion" x="40" y="{yl}">LENGUAJES EN MIS PROYECTOS</tex
 p.append(f'<text class="sub" x="{W-40}" y="{yl}" text-anchor="end">KeepSong y EktoPlackXD951, aproximado</text>')
 x = 40.0
 lw = W - 80
-p.append(f'<clipPath id="redondo"><rect x="40" y="{yl+14}" width="{lw}" height="14" rx="7"/></clipPath><g clip-path="url(#redondo)">')
+p.append(f'<clipPath id="redondo"><rect x="40" y="{yl+14}" width="{lw}" height="14" rx="7"/></clipPath><g clip-path="url(#redondo)"><g class="lengua">')
 for nombre, pct, color in LENGUAJES:
     p.append(f'<rect x="{x:.1f}" y="{yl+14}" width="{lw*pct/100:.1f}" height="14" fill="{color}"/>')
     x += lw * pct / 100
-p.append("</g>")
+p.append("</g></g>")
 x = 40.0
 for nombre, pct, color in LENGUAJES:
     p.append(f'<circle cx="{x+6:.1f}" cy="{yl+50}" r="6" fill="{color}"/>')
@@ -144,6 +144,12 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{alto}" vi
       .valor {{ font-size: 12.5px; font-weight: 700; fill: #e9e5ff; }}
       .eje {{ font-size: 12.5px; fill: #8b86a8; }}
       .leyenda {{ font-size: 14px; font-weight: 600; fill: #e9e5ff; }}
+      .crece {{ transform-box: fill-box; transform-origin: bottom; animation: crecer 1.1s cubic-bezier(.2,.8,.2,1) both; }}
+      .aparece {{ animation: aparecer .6s ease-out both; }}
+      .lengua {{ transform-box: fill-box; transform-origin: left; animation: llenar 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }}
+      @keyframes crecer {{ from {{ transform: scaleY(0); }} }}
+      @keyframes aparecer {{ from {{ opacity: 0; }} }}
+      @keyframes llenar {{ from {{ transform: scaleX(0); }} }}
     </style>
   </defs>
   {chr(10).join('  ' + x for x in p).replace('__ALTO__', str(alto - 12))}

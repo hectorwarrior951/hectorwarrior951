@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="26" viewBox="0 0 880 26" role="presentation">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset=".2" stop-color="#7c3aed"/><stop offset=".5" stop-color="#4f46e5"/><stop offset=".8" stop-color="#06b6d4"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="brillo" gradientUnits="userSpaceOnUse" x1="-200" x2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1080 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect x="0" y="12" width="880" height="2" rx="1" fill="url(#base)" filter="url(#glow)" opacity=".9"/>
+  <rect x="0" y="12" width="880" height="2" rx="1" fill="url(#base)"/>
+  <rect x="0" y="11" width="880" height="4" rx="2" fill="url(#brillo)" opacity=".8"/>
+  <g fill="#a78bfa"><circle cx="440" cy="13" r="4"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle></g>
+</svg>

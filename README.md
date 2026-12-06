@@ -1,15 +1,10 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="assets/perfil-hero2.webp" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
+  <img src="assets/perfil-hero3.webp" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Intereses: desarrollo web, edición de vídeo, redes sociales e IA con Claude.">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Disponible+para+pr%C3%A1cticas+en+mayo+de+2027;Aprendiendo+Java%2C+MySQL+y+desarrollo+web;Passionate+about+software+development" alt="Estudiante de 1º de DAW en Valencia. Disponible para prácticas en mayo de 2027.">
-</p>
-
-<p align="center">
-  <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Disponible+para+pr%C3%A1cticas+en+mayo+de+2027;Aprendiendo+Java%2C+MySQL+y+desarrollo+web;Edici%C3%B3n+de+v%C3%ADdeos+cortos+y+largos;Programando+con+IA+cada+d%C3%ADa;Passionate+about+software+development" alt="Estudiante de 1º de DAW en Valencia. Disponible para prácticas en mayo de 2027.">
 </p>
 
 <p align="center">
@@ -24,27 +19,25 @@ Estudio **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata y de
 
 Uso **Claude y Claude Code** a diario como herramientas de trabajo para investigar, planificar y programar, siempre revisando y entendiendo el resultado.
 
-```js
-const hector = {
-  estudios:    "1º de DAW en el CIPFP Mislata",
-  idiomas:     ["Español (nativo)", "Valenciano (nativo, B2)", "Inglés (A2 oficial, nivel B1-B2)"],
-  aprendiendo: ["Java", "MySQL", "PowerShell", "Git y GitHub en equipo"],
-  ia:          ["Claude", "Claude Code"],
-  practicas:   "100 h en mayo de 2027",
-};
-```
+<p align="center">
+  <img src="assets/terminal.svg" width="880" alt="Terminal de PowerShell animado. Get-Perfil: estudios 1º DAW en el CIPFP Mislata; ubicación Valencia, España; idiomas español, valenciano e inglés; aprendiendo Java, MySQL, PowerShell y Git; IA: Claude y Claude Code; me gusta programar, crear contenido y editar vídeo. Get-Disponibilidad: prácticas de 1º DAW, 100 h en mayo de 2027.">
+</p>
 
 <p align="center">
   <img src="assets/idiomas-habilidades.webp" width="100%" alt="Idiomas: español nativo; valenciano nativo con certificado B2; inglés con A2 oficial de la EOI y nivel real estimado B1-B2, con notables y sobresalientes en la ESO y el Bachillerato e intercambios en Londres y Boston. Habilidades personales: trabajo en equipo, ideas nuevas y creativas, paciente y tranquilo.">
 </p>
+
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
 
 <!-- ═══════════════════════════ PRÁCTICAS ═══════════════════════════ -->
 <a id="practicas"></a>
 ## 🎯 Prácticas
 
 <p align="center">
-  <img src="assets/practicas.webp" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeo con CapCut; y gestión de redes sociales.">
+  <img src="assets/practicas2.webp" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeos cortos y largos; y gestión de redes sociales.">
 </p>
+
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
 
 <!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
 <a id="experiencia"></a>
@@ -57,8 +50,8 @@ const hector = {
 **Creador de contenido en TikTok** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)) desde 2021, con contenido de videojuegos y humor:
 
 - 🗓️ **Planificación y constancia:** uno o dos vídeos al día durante meses.
-- 💡 **Creatividad:** formatos propios (retos, parodias de anuncios, edits) para diferenciar el contenido.
-- ✂️ **Edición con CapCut:** cortes, ritmo, transiciones, efectos, textos y sonido en vídeo corto.
+- 💡 **Creatividad:** formatos propios para diferenciar el contenido.
+- ✂️ **Edición con CapCut:** cortes, ritmo, transiciones, efectos, textos y sonido, tanto en vídeos cortos como largos.
 - 📈 **Análisis y crecimiento:** detectar qué formatos funcionan para crecer de forma orgánica.
 - 💬 **Comunidad:** trato con los seguidores en TikTok, YouTube e Instagram.
 
@@ -66,16 +59,20 @@ const hector = {
   <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/btn-tiktok.svg" height="74" alt="TikTok"></a>
 </p>
 
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
+
 <!-- ═══════════════════════════ HERRAMIENTAS ═══════════════════════════ -->
 ## 🛠️ Herramientas
 
 <p align="center">
-  <img src="assets/tools-domino.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
+  <img src="assets/tools-domino2.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
 </p>
 
 <p align="center">
-  <img src="assets/tools-grado.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, Java, MySQL, PowerShell, Docker, IntelliJ, VS Code y Git">
+  <img src="assets/tools-grado2.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, Java, MySQL, PowerShell, Docker, IntelliJ, VS Code y Git">
 </p>
+
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
 
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
 <a id="proyectos"></a>
@@ -94,6 +91,8 @@ const hector = {
 </p>
 
 **🦁 EktoPlackXD951:** la web de un creador de contenido convertida en un videojuego, con moneda propia, pase de temporada, minijuegos y una red social para la comunidad. Para ordenador y móvil, hecha con HTML, CSS, JavaScript y Node.js.
+
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
 <a id="actividad"></a>
@@ -118,7 +117,7 @@ const hector = {
 
 Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development, I enjoy **working in a team and bringing new, creative ideas**, and I'm a patient and calm person. I use **Claude and Claude Code** every day as work tools.
 
-Since 2021 I've been **creating and managing social media** as a TikTok content creator, growing a community of over 70K followers with several viral videos. I'm skilled at video editing, mainly with **CapCut**, and I also manage the social media of a local sports club and produce Shorts for a YouTube channel.
+Since 2021 I've been **creating and managing social media** as a TikTok content creator, growing a community of over 70K followers with several viral videos. I'm skilled at editing both short and long videos, and I also manage the social media of a local sports club and produce Shorts for a YouTube channel.
 
 - 🎵 **KeepSong:** a music player for your downloaded music on Windows and Android, with synced lyrics, listening stats, achievements and sync between devices.
 - 🦁 **EktoPlackXD951:** a content creator's website turned into a video game, with its own currency, a season pass, mini-games and a social network.
@@ -129,12 +128,14 @@ I'm available for a **100-hour internship in May 2027** (first-year DAW work pla
 
 </details>
 
+<p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
+
 <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
 <a id="contacto"></a>
 ## 📬 Contacto
 
 <p align="center">
-  ¿Hablamos de algún proyecto o de mis prácticas de 100 h en mayo de 2027?<br><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=%C2%BFHablamos%3F;Escr%C3%ADbeme+por+Instagram+o+por+email;Pr%C3%A1cticas+de+100+h+en+mayo+de+2027;Let's+build+something+together!" alt="¿Hablamos? Escríbeme por Instagram o por email."><br><br>
   <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
 </p>
