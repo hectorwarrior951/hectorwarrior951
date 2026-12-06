@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="assets/perfil-hero.jpg" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
+  <img src="assets/perfil-hero2.jpg" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
 </p>
 
 <p align="center">
