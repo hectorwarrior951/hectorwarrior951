@@ -1,6 +1,6 @@
-# Genera la serpiente del gráfico de contribuciones, el panel de estadísticas y la ficha «Ahora mismo»,
+# Genera la serpiente del gráfico de contribuciones, y el panel de estadísticas del perfil,
 # y los publica en la rama «output». Se actualiza sola cada 12 horas.
-name: Serpiente, estadísticas y ahora mismo
+name: Serpiente y estadísticas
 
 on:
   schedule:
@@ -29,9 +29,6 @@ jobs:
 
       - name: Generar el panel de estadísticas
         run: mkdir -p dist && python3 .github/scripts/estadisticas.py ${{ github.repository_owner }} dist/estadisticas.svg
-
-      - name: Generar la ficha «Ahora mismo»
-        run: python3 .github/scripts/ahora.py ${{ github.repository_owner }} ahora.json dist/ahora.svg
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
