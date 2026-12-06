@@ -73,7 +73,7 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 
 <!-- ─────────────── KeepSong ─────────────── -->
 <p align="center">
-  <img src="assets/ks-portada.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Versión 1.1. Código privado.">
+  <img src="assets/ks-portada2.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Versión 1.1. Código privado.">
 </p>
 <p align="center">
   <img src="assets/ks-datos.jpg" width="100%" alt="KeepSong en cifras: 23 rangos, 434 logros, 60 Cintas PEAK, 15 retos y 3 idiomas. Hecha con HTML, CSS y JavaScript, Electron, Java con WebView, Supabase y LRCLIB.">
