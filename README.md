@@ -11,6 +11,10 @@
   <a href="#sobre-mi"><img src="assets/nav-sobre-mi.svg" height="39" alt="Sobre mí"></a> <a href="#practicas"><img src="assets/nav-practicas.svg" height="39" alt="Prácticas"></a> <a href="#experiencia"><img src="assets/nav-experiencia.svg" height="39" alt="Experiencia"></a> <a href="#proyectos"><img src="assets/nav-proyectos.svg" height="39" alt="Proyectos"></a> <a href="#actividad"><img src="assets/nav-actividad.svg" height="39" alt="Actividad"></a> <a href="#contacto"><img src="assets/nav-contacto.svg" height="39" alt="Contacto"></a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hectorwarrior951/hectorwarrior951/output/ahora.svg" width="880" alt="Ahora mismo: lo que estoy aprendiendo, el proyecto en el que trabajo, mi objetivo y mi actividad reciente en GitHub. Se actualiza sola.">
+</p>
+
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
 <a id="sobre-mi"></a>
 ## 👨‍💻 Sobre mí
@@ -32,6 +36,10 @@ Uso **Claude y Claude Code** a diario como herramientas de trabajo para investig
 <!-- ═══════════════════════════ PRÁCTICAS ═══════════════════════════ -->
 <a id="practicas"></a>
 ## 🎯 Prácticas
+
+<p align="center">
+  <img src="assets/hoja-ruta.svg" width="880" alt="Hoja de ruta: Bachillerato completado; ahora en 1º de DAW en el CIPFP Mislata; objetivo, prácticas de 100 h en mayo de 2027; después 2º de DAW y el título de Técnico Superior en DAW.">
+</p>
 
 <p align="center">
   <img src="assets/practicas2.webp" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeos cortos y largos; y gestión de redes sociales.">
