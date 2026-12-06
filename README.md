@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/hector_warrior.951"><img src="assets/boton-ig.svg" height="74" alt="Instagram: @hector_warrior.951"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
+  <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
 </p>
 
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
@@ -55,7 +55,7 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 <p align="center">
   <img src="assets/redes-datos.svg" width="548" alt="Pico en TikTok: 72K seguidores. Vídeos virales: 3,1M y 1,5M de visitas.">
   <br>
-  <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/boton-tiktok.svg" height="74" alt="Abrir TikTok: @ektoplackxd951"></a>
+  <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/btn-tiktok.svg" height="74" alt="TikTok"></a>
 </p>
 
 ### 🤝 Otros proyectos de redes y contenido
@@ -77,94 +77,29 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
 ## 🚀 Proyectos destacados
 
-### <img src="assets/keepsong-icono.png" width="28" align="center" alt=""> KeepSong
-
-> **Tu música, tu letra, tu progreso. En el ordenador y en el móvil.**
-
-Un reproductor para la música que ya tienes descargada, con app de **Windows** y de **Android** que comparten la misma interfaz y se sincronizan entre sí.
-
-<table>
-  <tr>
-    <td width="40%" valign="top">
-
-🎤 **Letras sincronizadas** que se iluminan al cantarse y se traducen al momento.<br>
-🏆 **Música convertida en juego:** niveles, más de 20 rangos, rachas, retos diarios y **375 logros**.<br>
-📊 **Estadísticas de verdad** y resumen del año en tarjetas para compartir.<br>
-🎮 **Juegos con tus canciones:** «Adivina la canción» y Tier list.<br>
-👥 **Amigos**, mensajes y lo que están escuchando.<br>
-🔗 **Importa listas** de Spotify, YouTube Music, Apple Music y más.<br>
-🔒 **Sin anuncios ni rastreo:** tu música no sale de tu aparato.
-
-  </td>
-    <td width="60%" valign="top">
-      <img src="assets/keepsong-pc-progreso.jpg" alt="KeepSong en Windows: pantalla de progreso con nivel, racha y retos del día">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <img src="assets/keepsong-movil-inicio.png" width="190" alt="KeepSong en Android: pantalla de inicio">
-    </td>
-    <td valign="top">
-      <img src="assets/keepsong-pc-estadisticas.jpg" alt="KeepSong en Windows: estadísticas de escucha de la semana">
-    </td>
-  </tr>
-</table>
-
-<p>
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
-  <img src="https://img.shields.io/badge/Android_(Java)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android en Java">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Actualizaciones-firmadas_ed25519-555?style=flat-square" alt="Actualizaciones firmadas con ed25519">
-</p>
-
-<sub>🔒 Código privado. En Windows corre sobre Electron con un servidor local y en Android es una app nativa en Java con WebView. Cuentas y sincronización con Supabase.</sub>
-
----
-
-### 🌐 EktoPlackXD951
-
-> **La web de un creador de contenido convertida en un videojuego.**
-
-Web oficial de un creador de gameplays de Brawl Stars, Clash Royale y Geometry Dash. Cada visita da **Ekto Coins**, una moneda propia con la que se sube de nivel, se desbloquean insignias y se canjean productos de la tienda.
-
+<!-- ─────────────── KeepSong ─────────────── -->
 <p align="center">
-  <img src="assets/ekto-cifras.svg" width="810" alt="120 productos. 717 canciones. 22 minijuegos. 100 niveles de pase. 500 preguntas del test.">
+  <img src="assets/keepsong-portada.jpg" width="100%" alt="KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Hecha con Electron, Java, JavaScript y Supabase. Código privado.">
+</p>
+<p align="center">
+  <img src="assets/keepsong-funciones.jpg" width="100%" alt="Funciones de KeepSong: letras sincronizadas, niveles y 375 logros, estadísticas de escucha, juegos con tu música, amigos y sincronización, y sin anuncios ni rastreo.">
+</p>
+<p align="center">
+  <img src="assets/keepsong-galeria.jpg" width="100%" alt="Capturas de KeepSong en Windows: progreso, estadísticas y juegos.">
 </p>
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/ekto-inicio.jpg" alt="EktoPlackXD951: portada de la web"></td>
-    <td width="50%"><img src="assets/ekto-temporada.jpg" alt="EktoPlackXD951: pase de temporada"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/ekto-tienda.jpg" alt="EktoPlackXD951: tienda gamer"></td>
-    <td width="50%"><img src="assets/ekto-minijuegos.jpg" alt="EktoPlackXD951: minijuegos"></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="assets/ekto-movil.jpg" alt="EktoPlackXD951 adaptada al móvil"></td>
-  </tr>
-</table>
+<br>
 
-| | |
-|---|---|
-| 🪙 **Economía propia** | Ekto Coins que se ganan jugando, con rachas, ruleta diaria y misiones, y se canjean en la tienda. |
-| 💬 **Red social #EktoArmy** | Publicaciones, canales, mensajes directos, GIFs y perfiles sin salir de la web. |
-| 🎨 **Perfil personalizable** | 25 insignias, marcos, banners animados, temas, cursores y mascotas. |
-| 🧱 **Una sola página** | Todo en `index.html` con un router propio y transiciones animadas entre secciones. |
-| ♿ **Accesible** | Se usa entera con el teclado y tiene modo de movimiento reducido. |
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell">
+<!-- ─────────────── EktoPlackXD951 ─────────────── -->
+<p align="center">
+  <img src="assets/ekto-portada.jpg" width="100%" alt="EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. Para ordenador y móvil, hecha con HTML, CSS, JavaScript y Node.js. Código privado.">
 </p>
-
-<sub>🔒 Código privado.</sub>
+<p align="center">
+  <img src="assets/ekto-funciones.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de 100 niveles, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil personalizable.">
+</p>
+<p align="center">
+  <img src="assets/ekto-galeria.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y la red social #EktoArmy.">
+</p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
 ## 📈 Actividad
@@ -196,8 +131,8 @@ I'm open to **internships and new opportunities**. Feel free to reach out on Ins
 
 <p align="center">
   ¿Hablamos de algún proyecto o de prácticas?<br><br>
-  <a href="https://instagram.com/hector_warrior.951"><img src="assets/boton-ig.svg" height="74" alt="Instagram: @hector_warrior.951"></a>
-  <a href="mailto:hecguesan@gmail.com"><img src="assets/boton-email.svg" height="74" alt="Email: hecguesan@gmail.com"></a>
+  <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
+  <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
 </p>
 
 <p align="center">
