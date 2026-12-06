@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="assets/perfil-hero2.jpg" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
+  <img src="assets/perfil-hero2.webp" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ const hector = {
 ```
 
 <p align="center">
-  <img src="assets/idiomas-habilidades.jpg" width="100%" alt="Idiomas: español nativo; valenciano nativo con certificado B2; inglés con A2 oficial de la EOI y nivel real estimado B1-B2, con notables y sobresalientes en la ESO y el Bachillerato e intercambios en Londres y Boston. Habilidades personales: trabajo en equipo, ideas nuevas y creativas, paciente y tranquilo.">
+  <img src="assets/idiomas-habilidades.webp" width="100%" alt="Idiomas: español nativo; valenciano nativo con certificado B2; inglés con A2 oficial de la EOI y nivel real estimado B1-B2, con notables y sobresalientes en la ESO y el Bachillerato e intercambios en Londres y Boston. Habilidades personales: trabajo en equipo, ideas nuevas y creativas, paciente y tranquilo.">
 </p>
 
 <!-- ═══════════════════════════ PRÁCTICAS ═══════════════════════════ -->
@@ -43,7 +43,7 @@ const hector = {
 ## 🎯 Prácticas
 
 <p align="center">
-  <img src="assets/practicas.jpg" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeo con CapCut; y gestión de redes sociales.">
+  <img src="assets/practicas.webp" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeo con CapCut; y gestión de redes sociales.">
 </p>
 
 <!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
@@ -51,7 +51,7 @@ const hector = {
 ## 💼 Experiencia
 
 <p align="center">
-  <img src="assets/experiencia.jpg" width="100%" alt="Experiencia en creación y gestión de redes sociales: creador de contenido en TikTok desde 2021, con un pico de 72K seguidores y vídeos de 3,1M y 1,5M de visitas; redes de un club deportivo; y vídeos para un canal de YouTube.">
+  <img src="assets/experiencia.webp" width="100%" alt="Experiencia en creación y gestión de redes sociales: creador de contenido en TikTok desde 2021, con un pico de 72K seguidores y vídeos de 3,1M y 1,5M de visitas; redes de un club deportivo; y vídeos para un canal de YouTube.">
 </p>
 
 **Creador de contenido en TikTok** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)) desde 2021, con contenido de videojuegos y humor:
@@ -82,7 +82,7 @@ const hector = {
 ## 🚀 Proyectos destacados
 
 <p align="center">
-  <img src="assets/ks-portada2.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Código privado.">
+  <img src="assets/ks-portada2.webp" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Código privado.">
 </p>
 
 **🎵 KeepSong:** reproductor para la música que ya tienes descargada, con la misma interfaz en Windows y Android. Tiene letras sincronizadas, estadísticas de escucha, logros y sincronización entre aparatos. Hecho con HTML, CSS, JavaScript, Electron, Java y Supabase.
@@ -90,7 +90,7 @@ const hector = {
 <br>
 
 <p align="center">
-  <img src="assets/ekto-portada5.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido convertida en un videojuego. Código privado.">
+  <img src="assets/ekto-portada5.webp" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido convertida en un videojuego. Código privado.">
 </p>
 
 **🦁 EktoPlackXD951:** la web de un creador de contenido convertida en un videojuego, con moneda propia, pase de temporada, minijuegos y una red social para la comunidad. Para ordenador y móvil, hecha con HTML, CSS, JavaScript y Node.js.
