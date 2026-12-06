@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/datos.svg" width="772" alt="Valencia, España. 1º DAW en el CIPFP Mislata. Abierto a prácticas.">
+  <img src="assets/perfil-datos.svg" width="806" alt="Valencia, España. 1º DAW en el CIPFP Mislata. Prácticas de 1º DAW: 100 horas en mayo de 2027.">
 </p>
 
 <p align="center">
@@ -30,9 +30,9 @@ const hector = {
   ubicacion:   "Valencia, España",
   estudios:    "1º de DAW en el CIPFP Mislata",
   proyectos:   ["KeepSong", "EktoPlackXD951"],
-  aprendiendo: ["Java", "SQL", "Git y GitHub en equipo"],
+  aprendiendo: ["Java", "MySQL", "PowerShell", "Git y GitHub en equipo"],
   ia:          ["Claude", "Claude Code"],
-  buscando:    "Prácticas y oportunidades para seguir creciendo",
+  practicas:   "100 h de prácticas de 1º DAW en mayo de 2027",
 };
 ```
 
@@ -67,11 +67,11 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 ## 🛠️ Herramientas
 
 <p align="center">
-  <img src="assets/herramientas-domino.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
+  <img src="assets/tools-domino.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
 </p>
 
 <p align="center">
-  <img src="assets/herramientas-grado.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, SQL, Java, Docker, IntelliJ, VS Code y Git">
+  <img src="assets/tools-grado.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, Java, MySQL, PowerShell, Docker, IntelliJ, VS Code y Git">
 </p>
 
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
@@ -79,26 +79,41 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 
 <!-- ─────────────── KeepSong ─────────────── -->
 <p align="center">
-  <img src="assets/keepsong-portada.jpg" width="100%" alt="KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Hecha con Electron, Java, JavaScript y Supabase. Código privado.">
+  <img src="assets/ks-portada.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Versión 1.1. Código privado.">
 </p>
 <p align="center">
-  <img src="assets/keepsong-funciones.jpg" width="100%" alt="Funciones de KeepSong: letras sincronizadas, niveles y 375 logros, estadísticas de escucha, juegos con tu música, amigos y sincronización, y sin anuncios ni rastreo.">
+  <img src="assets/ks-cifras.jpg" width="100%" alt="KeepSong en cifras: 23 rangos, 434 logros, 60 Cintas PEAK secretas, 15 retos y 3 idiomas (español, valenciano e inglés).">
 </p>
 <p align="center">
-  <img src="assets/keepsong-galeria.jpg" width="100%" alt="Capturas de KeepSong en Windows: progreso, estadísticas y juegos.">
+  <img src="assets/ks-funciones.jpg" width="100%" alt="Funciones de KeepSong: letra palabra a palabra con karaoke y traducción, progreso y logros, juegos con tu música, estadísticas para compartir, amigos y sincronización, importar listas de Spotify y otras apps, ecualizador y fundidos, y buscador de acciones con Ctrl K.">
+</p>
+<p align="center">
+  <img src="assets/ks-letra.svg" width="100%" alt="Animación de la letra de KeepSong: cada frase se ilumina cuando se canta y la letra baja sola.">
+</p>
+<p align="center">
+  <img src="assets/ks-rangos.jpg" width="100%" alt="Sube de rango escuchando: emblemas de KeepSong desde Oyente, nivel 1, hasta Absoluto, nivel 1000.">
+</p>
+<p align="center">
+  <img src="assets/ks-galeria.jpg" width="100%" alt="KeepSong en Windows: progreso, adivina la canción, tier list, compartir, estadísticas y biblioteca.">
+</p>
+<p align="center">
+  <img src="assets/ks-movil.jpg" width="100%" alt="La misma app en Android: inicio, canciones, estadísticas y perfil.">
+</p>
+<p align="center">
+  <img src="assets/ks-tecnologia.jpg" width="100%" alt="Cómo está hecha KeepSong: interfaz en HTML, CSS y JavaScript sin frameworks; Electron en Windows; Java con WebView en Android; Supabase y LRCLIB en la nube.">
 </p>
 
 <br>
 
 <!-- ─────────────── EktoPlackXD951 ─────────────── -->
 <p align="center">
-  <img src="assets/ekto-portada.jpg" width="100%" alt="EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. Para ordenador y móvil, hecha con HTML, CSS, JavaScript y Node.js. Código privado.">
+  <img src="assets/ek-portada.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. Código privado.">
 </p>
 <p align="center">
-  <img src="assets/ekto-funciones.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de 100 niveles, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil personalizable.">
+  <img src="assets/ek-funciones.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de 100 niveles, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil personalizable.">
 </p>
 <p align="center">
-  <img src="assets/ekto-galeria.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y la red social #EktoArmy.">
+  <img src="assets/ek-galeria.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y la red social #EktoArmy.">
 </p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
@@ -121,16 +136,16 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 
 Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. I'm very creative and skilled at video editing, mainly with **CapCut**. I also manage the social media of a local sports club and produce animated Shorts for a YouTube channel. Some of my personal projects:
 
-- 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with synced lyrics, listening stats, levels, 375 achievements, friends and cloud sync through Supabase.
+- 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with word-by-word lyrics, listening stats, 23 ranks, 434 achievements, music games, friends and cloud sync through Supabase. Available in Spanish, Valencian and English.
 - 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
 
-I'm open to **internships and new opportunities**. Feel free to reach out on Instagram or by email.
+I'm available for a **100-hour internship in May 2027** (first-year DAW work placement) and open to new opportunities. Feel free to reach out on Instagram or by email.
 
 <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
 ## 📬 Contacto
 
 <p align="center">
-  ¿Hablamos de algún proyecto o de prácticas?<br><br>
+  ¿Hablamos de algún proyecto o de mis prácticas de 100 h en mayo de 2027?<br><br>
   <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
 </p>

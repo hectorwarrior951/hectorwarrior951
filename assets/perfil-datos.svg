@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="772" height="72" viewBox="0 0 772 72" role="img" aria-label="Valencia, España. 1º DAW en el CIPFP Mislata. Abierto a prácticas.">
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="72" viewBox="0 0 806 72" role="img" aria-label="Valencia, España. 1º DAW en el CIPFP Mislata. Prácticas de 1º DAW: disponible 100 horas en mayo de 2027.">
   <defs>
     <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#7c3aed"/>
@@ -34,16 +34,16 @@
     <text class="valor" x="62" y="45">1º DAW en el CIPFP Mislata</text>
   </g>
 
-  <!-- Estado -->
+  <!-- Prácticas -->
   <g transform="translate(538 6)">
-    <rect class="tarjeta" width="228" height="60" rx="16"/>
+    <rect class="tarjeta" width="262" height="60" rx="16"/>
     <circle cx="32" cy="30" r="19" fill="#10b981" fill-opacity="0.16"/>
     <circle cx="32" cy="30" r="6" fill="#34d399" fill-opacity="0.5">
       <animate attributeName="r" values="6;15;6" dur="2.2s" repeatCount="indefinite"/>
       <animate attributeName="fill-opacity" values="0.55;0;0.55" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="32" cy="30" r="6" fill="#34d399"/>
-    <text class="etiqueta" x="62" y="25">ESTADO</text>
-    <text class="valor" x="62" y="45">Abierto a prácticas</text>
+    <text class="etiqueta" x="62" y="25">PRÁCTICAS DE 1º DAW</text>
+    <text class="valor" x="62" y="45">100 h en mayo de 2027</text>
   </g>
 </svg>
