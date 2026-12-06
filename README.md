@@ -65,11 +65,11 @@ Uso **Claude y Claude Code** a diario como herramientas de trabajo para investig
 ## 🛠️ Herramientas
 
 <p align="center">
-  <img src="assets/tools-domino2.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
+  <img src="assets/tools-domino3.svg" width="810" alt="Domino: GitHub, Claude Code y CapCut">
 </p>
 
 <p align="center">
-  <img src="assets/tools-grado2.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, Java, MySQL, PowerShell, Docker, IntelliJ, VS Code y Git">
+  <img src="assets/tools-grado3.svg" width="810" alt="Aprendiendo en el grado: HTML, CSS, JavaScript, TypeScript, Java, MySQL, PowerShell, Docker, IntelliJ, VS Code y Git">
 </p>
 
 <p align="center"><img src="assets/divisor.svg" width="880" alt=""></p>
