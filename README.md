@@ -12,50 +12,59 @@
   <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
 </p>
 
+<p align="center">
+  <a href="#sobre-mi"><img src="assets/nav-sobre-mi.svg" height="44" alt="Sobre mí"></a> <a href="#practicas"><img src="assets/nav-practicas.svg" height="44" alt="Prácticas"></a> <a href="#experiencia"><img src="assets/nav-experiencia.svg" height="44" alt="Experiencia"></a> <a href="#proyectos"><img src="assets/nav-proyectos.svg" height="44" alt="Proyectos"></a> <a href="#actividad"><img src="assets/nav-actividad.svg" height="44" alt="Actividad"></a> <a href="#contacto"><img src="assets/nav-contacto.svg" height="44" alt="Contacto"></a>
+</p>
+
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
+<a id="sobre-mi"></a>
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata, en Valencia. Me apasiona el desarrollo de software y dedico mi tiempo libre a seguir formándome con proyectos personales, cuidando el diseño, el rendimiento y la accesibilidad. Soy una persona **muy creativa** y me gusta llevar esa creatividad tanto al código como a la creación de contenido audiovisual.
+Estudio **1º de Desarrollo de Aplicaciones Web (DAW)** en el CIPFP Mislata y dedico mi tiempo libre a aprender con proyectos propios. Me gusta **trabajar en equipo y aportar ideas nuevas y creativas**; soy una persona **paciente y tranquila**, y me gusta entender bien lo que construyo.
 
-Manejo con soltura **Claude y Claude Code**, y los uso a diario como herramienta de trabajo: me ayudan a investigar, planificar y llevar a cabo las ideas y proyectos que se me ocurren, siempre entendiendo y revisando lo que construyo.
+Uso **Claude y Claude Code** a diario como herramientas de trabajo para investigar, planificar y programar, siempre revisando y entendiendo el resultado.
 
 ```js
 const hector = {
-  ubicacion:   "Valencia, España",
   estudios:    "1º de DAW en el CIPFP Mislata",
-  proyectos:   ["KeepSong", "EktoPlackXD951"],
+  idiomas:     ["Español (nativo)", "Valenciano (nativo, B2)", "Inglés (A2 oficial, nivel B1-B2)"],
   aprendiendo: ["Java", "MySQL", "PowerShell", "Git y GitHub en equipo"],
   ia:          ["Claude", "Claude Code"],
-  practicas:   "100 h de prácticas de 1º DAW en mayo de 2027",
+  practicas:   "100 h en mayo de 2027",
 };
 ```
 
-<!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
-## 💼 Experiencia
-
-### 📱 Creación y gestión de redes sociales
-**Creador de contenido en TikTok** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)) &nbsp;|&nbsp; Desde 2021
-
-Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojuegos y humor. Llegué a reunir una comunidad de más de 70.000 seguidores y varios de mis vídeos se hicieron virales.
-
-- 🗓️ **Planificación y constancia:** publicación de uno o dos vídeos al día durante meses.
-- 💡 **Creatividad:** ideas y formatos propios (retos, parodias de anuncios, edits) para diferenciar el contenido.
-- ✂️ **Edición de vídeo con CapCut:** buen manejo de cortes, ritmo, transiciones, efectos, textos y sonido en vídeo corto.
-- 🎬 **Creación de contenido:** idea, grabación y montaje adaptados a cada plataforma.
-- 📈 **Análisis y crecimiento:** detectar qué formatos y temas funcionan mejor para hacer crecer la cuenta de forma orgánica.
-- 💬 **Gestión de comunidad:** trato con los seguidores y una red social propia dentro de mi web.
-- 🔁 **Varias plataformas:** TikTok, YouTube e Instagram.
-
 <p align="center">
-  <img src="assets/redes-datos.svg" width="548" alt="Pico en TikTok: 72K seguidores. Vídeos virales: 3,1M y 1,5M de visitas.">
-  <br>
-  <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/btn-tiktok.svg" height="74" alt="TikTok"></a>
+  <img src="assets/idiomas-habilidades.jpg" width="100%" alt="Idiomas: español nativo; valenciano nativo con certificado B2; inglés con A2 oficial de la EOI y nivel real estimado B1-B2, con notables y sobresalientes en la ESO y el Bachillerato e intercambios en Londres y Boston. Habilidades personales: trabajo en equipo, ideas nuevas y creativas, paciente y tranquilo.">
 </p>
 
-### 🤝 Otros proyectos de redes y contenido
+<!-- ═══════════════════════════ PRÁCTICAS ═══════════════════════════ -->
+<a id="practicas"></a>
+## 🎯 Prácticas
 
-- 🏀 **Gestión de redes de un club deportivo local:** diseño y publicación en Instagram de resultados, agenda de partidos y noticias, con plantillas propias para mantener una imagen coherente.
-- 🎞️ **Producción de vídeos para un canal de YouTube:** guion, animación, edición y publicación de Shorts, revisando las métricas de cada vídeo para mejorar los siguientes.
+<p align="center">
+  <img src="assets/practicas.jpg" width="100%" alt="Prácticas de 1º DAW, disponible 100 h en mayo de 2027. Qué puedo aportar: desarrollo web con HTML, CSS y JavaScript; trabajo con IA usando Claude y Claude Code; contenido y edición de vídeo con CapCut; y gestión de redes sociales.">
+</p>
+
+<!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
+<a id="experiencia"></a>
+## 💼 Experiencia
+
+<p align="center">
+  <img src="assets/experiencia.jpg" width="100%" alt="Experiencia en creación y gestión de redes sociales: creador de contenido en TikTok desde 2021, con un pico de 72K seguidores y vídeos de 3,1M y 1,5M de visitas; redes de un club deportivo; y vídeos para un canal de YouTube.">
+</p>
+
+**Creador de contenido en TikTok** ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)) desde 2021, con contenido de videojuegos y humor:
+
+- 🗓️ **Planificación y constancia:** uno o dos vídeos al día durante meses.
+- 💡 **Creatividad:** formatos propios (retos, parodias de anuncios, edits) para diferenciar el contenido.
+- ✂️ **Edición con CapCut:** cortes, ritmo, transiciones, efectos, textos y sonido en vídeo corto.
+- 📈 **Análisis y crecimiento:** detectar qué formatos funcionan para crecer de forma orgánica.
+- 💬 **Comunidad:** trato con los seguidores en TikTok, YouTube e Instagram.
+
+<p align="center">
+  <a href="https://www.tiktok.com/@ektoplackxd951"><img src="assets/btn-tiktok.svg" height="74" alt="TikTok"></a>
+</p>
 
 <!-- ═══════════════════════════ HERRAMIENTAS ═══════════════════════════ -->
 ## 🛠️ Herramientas
@@ -69,36 +78,25 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 </p>
 
 <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
+<a id="proyectos"></a>
 ## 🚀 Proyectos destacados
 
-<!-- ─────────────── KeepSong ─────────────── -->
 <p align="center">
-  <img src="assets/ks-portada2.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Versión 1.1. Código privado.">
+  <img src="assets/ks-portada2.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Código privado.">
 </p>
-<p align="center">
-  <img src="assets/ks-datos.jpg" width="100%" alt="KeepSong en cifras: 23 rangos, 434 logros, 60 Cintas PEAK, 15 retos y 3 idiomas. Hecha con HTML, CSS y JavaScript, Electron, Java con WebView, Supabase y LRCLIB.">
-</p>
-<p align="center">
-  <img src="assets/ks-funciones2.jpg" width="100%" alt="Funciones de KeepSong: letra en vivo, progreso, juegos, estadísticas, amigos, importar listas, sonido y Ctrl K.">
-</p>
-<p align="center">
-  <img src="assets/ks-capturas.jpg" width="100%" alt="Capturas de KeepSong en Windows: progreso y juegos.">
-</p>
+
+**🎵 KeepSong:** reproductor para la música que ya tienes descargada, con la misma interfaz en Windows y Android. Tiene letras sincronizadas, estadísticas de escucha, logros y sincronización entre aparatos. Hecho con HTML, CSS, JavaScript, Electron, Java y Supabase.
 
 <br>
 
-<!-- ─────────────── EktoPlackXD951 ─────────────── -->
 <p align="center">
-  <img src="assets/ekto-portada3.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. 7 temporadas, 100 niveles de pase, 22 minijuegos y 717 canciones. Código privado.">
-</p>
-<p align="center">
-  <img src="assets/ekto-funciones3.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de temporada, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil a tu gusto.">
-</p>
-<p align="center">
-  <img src="assets/ekto-galeria3.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y #EktoArmy.">
+  <img src="assets/ekto-portada5.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido convertida en un videojuego. Código privado.">
 </p>
 
+**🦁 EktoPlackXD951:** la web de un creador de contenido convertida en un videojuego, con moneda propia, pase de temporada, minijuegos y una red social para la comunidad. Para ordenador y móvil, hecha con HTML, CSS, JavaScript y Node.js.
+
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
+<a id="actividad"></a>
 ## 📈 Actividad en GitHub
 
 <p align="center">
@@ -114,26 +112,31 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
 </p>
 
 <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
-## 🇬🇧 In English
+<details>
+<summary><b>🇬🇧 Read in English</b></summary>
+<br>
 
-Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development and I use **Claude and Claude Code** every day as work tools. Since 2021 I've also been **creating and managing social media** as a TikTok content creator ([@ektoplackxd951](https://www.tiktok.com/@ektoplackxd951)), growing a community of over 70K followers with several viral videos. I'm very creative and skilled at video editing, mainly with **CapCut**. I also manage the social media of a local sports club and produce animated Shorts for a YouTube channel. Some of my personal projects:
+Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student at CIPFP Mislata in Valencia, Spain. I'm passionate about software development, I enjoy **working in a team and bringing new, creative ideas**, and I'm a patient and calm person. I use **Claude and Claude Code** every day as work tools.
 
-- 🎵 **KeepSong**: a music player for your downloaded music on Windows (Electron) and Android (Java), with word-by-word lyrics, listening stats, 23 ranks, 434 achievements, music games, friends and cloud sync through Supabase. Available in Spanish, Valencian and English.
-- 🌐 **EktoPlackXD951**: a content creator's website turned into a video game, with its own virtual currency, a 100-level season pass, 22 mini-games, a 717-song player and its own social network.
+Since 2021 I've been **creating and managing social media** as a TikTok content creator, growing a community of over 70K followers with several viral videos. I'm skilled at video editing, mainly with **CapCut**, and I also manage the social media of a local sports club and produce Shorts for a YouTube channel.
 
-I'm available for a **100-hour internship in May 2027** (first-year DAW work placement) and open to new opportunities. Feel free to reach out on Instagram or by email.
+- 🎵 **KeepSong:** a music player for your downloaded music on Windows and Android, with synced lyrics, listening stats, achievements and sync between devices.
+- 🦁 **EktoPlackXD951:** a content creator's website turned into a video game, with its own currency, a season pass, mini-games and a social network.
+
+**Languages:** Spanish (native), Valencian (native, B2 certificate) and English (official A2, real level around B1-B2, with two exchanges in London and Boston).
+
+I'm available for a **100-hour internship in May 2027** (first-year DAW work placement). Feel free to reach out on Instagram or by email.
+
+</details>
 
 <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
+<a id="contacto"></a>
 ## 📬 Contacto
 
 <p align="center">
   ¿Hablamos de algún proyecto o de mis prácticas de 100 h en mayo de 2027?<br><br>
   <a href="https://instagram.com/hector_warrior.951"><img src="assets/btn-instagram.svg" height="74" alt="Instagram"></a>
   <a href="mailto:hecguesan@gmail.com"><img src="assets/btn-email.svg" height="74" alt="Email"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hectorwarrior951&label=Visitas%20al%20perfil&color=7c3aed&style=flat-square" alt="Visitas al perfil">
 </p>
 
 <p align="center">

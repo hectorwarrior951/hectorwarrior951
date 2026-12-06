@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="44" viewBox="0 0 138 44" role="img" aria-label="Ir a Proyectos">
+  <rect x="2" y="4" width="134" height="36" rx="18" fill="#17132b" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.5"/>
+  <circle cx="22" cy="22" r="5" fill="#22d3ee"/>
+  <text x="36" y="27.5" fill="#f5f3ff" style="font: 700 15px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;">Proyectos</text>
+</svg>
