@@ -1,6 +1,6 @@
-# Genera la serpiente que recorre el gráfico de contribuciones del perfil
-# y la publica en la rama «output». Se actualiza sola cada 12 horas.
-name: Serpiente de contribuciones
+# Genera la serpiente del gráfico de contribuciones y el panel de estadísticas del perfil,
+# y los publica en la rama «output». Se actualiza sola cada 12 horas.
+name: Serpiente y estadísticas
 
 on:
   schedule:
@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generar la serpiente
         uses: Platane/snk/svg-only@v3
         with:
@@ -24,6 +26,9 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#a78bfa&color_dots=#161b22,#2e1065,#5b21b6,#7c3aed,#a78bfa
+
+      - name: Generar el panel de estadísticas
+        run: mkdir -p dist && python3 .github/scripts/estadisticas.py ${{ github.repository_owner }} dist/estadisticas.svg
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4

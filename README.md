@@ -1,16 +1,10 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:06b6d4&height=220&section=header&text=H%C3%A9ctor%20Guerrero&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descSize=20&descAlignY=56&animation=fadeIn" alt="Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web" width="100%">
+  <img src="assets/perfil-hero.jpg" width="100%" alt="Hola, soy Héctor Guerrero, estudiante de Desarrollo de Aplicaciones Web. Me apasiona el desarrollo de software, la creación de contenido y la edición de vídeo. Formación: 1º DAW en el CIPFP Mislata. Ubicación: Valencia, España. Prácticas: 100 h en mayo de 2027. Redes: 72K seguidores en TikTok.">
 </p>
 
 <p align="center">
-  <a href="#-proyectos-destacados">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Me+apasiona+el+desarrollo+de+software;Aprendiendo+Java%2C+SQL+y+desarrollo+web;Passionate+about+software+development" alt="Estudiante de 1º de DAW en Valencia. Me apasiona el desarrollo de software.">
-  </a>
-</p>
-
-<p align="center">
-  <img src="assets/perfil-datos.svg" width="806" alt="Valencia, España. 1º DAW en el CIPFP Mislata. Prácticas de 1º DAW: 100 horas en mayo de 2027.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Estudiante+de+1%C2%BA+de+DAW+en+Valencia;Disponible+para+pr%C3%A1cticas+en+mayo+de+2027;Aprendiendo+Java%2C+MySQL+y+desarrollo+web;Passionate+about+software+development" alt="Estudiante de 1º de DAW en Valencia. Disponible para prácticas en mayo de 2027.">
 </p>
 
 <p align="center">
@@ -82,45 +76,33 @@ Desde 2021 creo y gestiono mis propias redes sociales, con contenido de videojue
   <img src="assets/ks-portada.jpg" width="100%" alt="Proyecto 01: KeepSong, app para Windows y Android. Tu música, tu letra, tu progreso. Un reproductor para la música que ya tienes descargada, con la misma interfaz en el ordenador y en el móvil. Versión 1.1. Código privado.">
 </p>
 <p align="center">
-  <img src="assets/ks-cifras.jpg" width="100%" alt="KeepSong en cifras: 23 rangos, 434 logros, 60 Cintas PEAK secretas, 15 retos y 3 idiomas (español, valenciano e inglés).">
+  <img src="assets/ks-datos.jpg" width="100%" alt="KeepSong en cifras: 23 rangos, 434 logros, 60 Cintas PEAK, 15 retos y 3 idiomas. Hecha con HTML, CSS y JavaScript, Electron, Java con WebView, Supabase y LRCLIB.">
 </p>
 <p align="center">
-  <img src="assets/ks-funciones.jpg" width="100%" alt="Funciones de KeepSong: letra palabra a palabra con karaoke y traducción, progreso y logros, juegos con tu música, estadísticas para compartir, amigos y sincronización, importar listas de Spotify y otras apps, ecualizador y fundidos, y buscador de acciones con Ctrl K.">
+  <img src="assets/ks-funciones2.jpg" width="100%" alt="Funciones de KeepSong: letra en vivo, progreso, juegos, estadísticas, amigos, importar listas, sonido y Ctrl K.">
 </p>
 <p align="center">
-  <img src="assets/ks-letra.svg" width="100%" alt="Animación de la letra de KeepSong: cada frase se ilumina cuando se canta y la letra baja sola.">
-</p>
-<p align="center">
-  <img src="assets/ks-rangos.jpg" width="100%" alt="Sube de rango escuchando: emblemas de KeepSong desde Oyente, nivel 1, hasta Absoluto, nivel 1000.">
-</p>
-<p align="center">
-  <img src="assets/ks-galeria.jpg" width="100%" alt="KeepSong en Windows: progreso, adivina la canción, tier list, compartir, estadísticas y biblioteca.">
-</p>
-<p align="center">
-  <img src="assets/ks-movil.jpg" width="100%" alt="La misma app en Android: inicio, canciones, estadísticas y perfil.">
-</p>
-<p align="center">
-  <img src="assets/ks-tecnologia.jpg" width="100%" alt="Cómo está hecha KeepSong: interfaz en HTML, CSS y JavaScript sin frameworks; Electron en Windows; Java con WebView en Android; Supabase y LRCLIB en la nube.">
+  <img src="assets/ks-capturas.jpg" width="100%" alt="Capturas de KeepSong en Windows: progreso y juegos.">
 </p>
 
 <br>
 
 <!-- ─────────────── EktoPlackXD951 ─────────────── -->
 <p align="center">
-  <img src="assets/ek-portada.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. Código privado.">
+  <img src="assets/ekto-portada3.jpg" width="100%" alt="Proyecto 02: EktoPlackXD951, web de un creador de contenido. La web convertida en un videojuego: cada visita da Ekto Coins para subir de nivel, desbloquear insignias y canjear productos. 7 temporadas, 100 niveles de pase, 22 minijuegos y 717 canciones. Código privado.">
 </p>
 <p align="center">
-  <img src="assets/ek-funciones.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de 100 niveles, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil personalizable.">
+  <img src="assets/ekto-funciones3.jpg" width="100%" alt="Funciones de EktoPlackXD951: economía propia, pase de temporada, 22 minijuegos, 717 canciones, red social #EktoArmy y perfil a tu gusto.">
 </p>
 <p align="center">
-  <img src="assets/ek-galeria.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y la red social #EktoArmy.">
+  <img src="assets/ekto-galeria3.jpg" width="100%" alt="Capturas de EktoPlackXD951: tienda gamer, pase de temporada, minijuegos y #EktoArmy.">
 </p>
 
 <!-- ═══════════════════════════ ACTIVIDAD ═══════════════════════════ -->
-## 📈 Actividad
+## 📈 Actividad en GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hectorwarrior951&locale=es&hide_border=true&background=0d1117&ring=7c3aed&fire=06b6d4&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="Racha de contribuciones de Héctor en GitHub">
+  <img src="https://raw.githubusercontent.com/hectorwarrior951/hectorwarrior951/output/estadisticas.svg" width="880" alt="Estadísticas de GitHub de Héctor: contribuciones del último año, rachas, contribuciones por mes y por día de la semana, y lenguajes de sus proyectos. Se actualiza cada 12 horas.">
 </p>
 
 <p align="center">
