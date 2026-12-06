@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#sobre-mi"><img src="assets/nav-sobre-mi.svg" height="44" alt="Sobre mí"></a> <a href="#practicas"><img src="assets/nav-practicas.svg" height="44" alt="Prácticas"></a> <a href="#experiencia"><img src="assets/nav-experiencia.svg" height="44" alt="Experiencia"></a> <a href="#proyectos"><img src="assets/nav-proyectos.svg" height="44" alt="Proyectos"></a> <a href="#actividad"><img src="assets/nav-actividad.svg" height="44" alt="Actividad"></a> <a href="#contacto"><img src="assets/nav-contacto.svg" height="44" alt="Contacto"></a>
+  <a href="#sobre-mi"><img src="assets/nav-sobre-mi.svg" height="39" alt="Sobre mí"></a> <a href="#practicas"><img src="assets/nav-practicas.svg" height="39" alt="Prácticas"></a> <a href="#experiencia"><img src="assets/nav-experiencia.svg" height="39" alt="Experiencia"></a> <a href="#proyectos"><img src="assets/nav-proyectos.svg" height="39" alt="Proyectos"></a> <a href="#actividad"><img src="assets/nav-actividad.svg" height="39" alt="Actividad"></a> <a href="#contacto"><img src="assets/nav-contacto.svg" height="39" alt="Contacto"></a>
 </p>
 
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
