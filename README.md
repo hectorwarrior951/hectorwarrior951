@@ -85,6 +85,8 @@ Uso **Claude y Claude Code** a diario como herramientas de trabajo para investig
 **🎵 KeepSong:** reproductor para la música que ya tienes descargada, con la misma interfaz en Windows y Android. Hecho con HTML, CSS, JavaScript, Electron, Java y Supabase.
 
 - 💚 **Completamente gratis:** sin anuncios, sin suscripciones y sin compras dentro de la app.
+- ⏭️ **Sin límites al escuchar:** saltos ilimitados y eliges siempre la canción que quieras.
+- 🎶 **Colas y listas personalizadas:** las creas y las ordenas a tu gusto.
 - ✨ **Muchas funcionalidades:** letras sincronizadas y traducidas, karaoke, ecualizador, mezclas automáticas, juegos, amigos con chat y sincronización entre aparatos.
 - 🏆 **497 logros y 23 rangos:** niveles, rachas, retos y cintas secretas para coleccionar.
 - 📊 **Estadísticas completas:** por día, semana, mes, año o desde siempre, con tu resumen del año.
@@ -124,7 +126,7 @@ Hi! I'm **Héctor**, a first-year **Web Application Development (DAW)** student 
 
 Since 2021 I've been **creating and managing social media** as a TikTok content creator, growing a community of over 70K followers with several viral videos. I'm skilled at editing both short and long videos, and I also manage the social media of a local sports club and produce Shorts for a YouTube channel.
 
-- 🎵 **KeepSong:** a music player for your downloaded music on Windows and Android. **Completely free**, with no ads, subscriptions or in-app purchases. It has synced lyrics, full listening stats, 497 achievements, games, friends and sync between devices.
+- 🎵 **KeepSong:** a music player for your downloaded music on Windows and Android. **Completely free**, with no ads, subscriptions or in-app purchases. Unlimited skips, play any song you like, and custom queues and playlists. It also has synced lyrics, full listening stats, 497 achievements, games, friends and sync between devices.
 - 🦁 **EktoPlackXD951:** a content creator's website turned into a video game, with its own currency, a season pass, mini-games and a social network.
 
 **Languages:** Spanish (native), Valencian (native, B2 certificate) and English (official A2, real level around B1-B2, with two exchanges in London and Boston).
